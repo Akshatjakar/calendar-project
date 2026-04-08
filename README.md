@@ -111,3 +111,4 @@ src/
 - **Export to PDF** — use `@react-pdf/renderer` to print the month view
 - **Keyboard shortcuts** — arrow keys to navigate months, Escape to clear selection
 - **i18n** — locale-aware first day of week and holiday sets
+# calendar-project
